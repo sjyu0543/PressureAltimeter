@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background -->
+    <color name="bgDark">#0D1117</color>
+
+    <!-- Cards -->
+    <color name="cardDark">#161B22</color>
+    <color name="cardPressure">#1A2332</color>
+    <color name="cardAltitude">#1A2820</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#E6EDF3</color>
+    <color name="textSecondary">#7D8590</color>
+
+    <!-- Accent -->
+    <color name="colorAccent">#58A6FF</color>
+    <color name="colorAccent2">#3FB950</color>
+    <color name="colorActive">#3FB950</color>
+    <color name="colorPause">#7D8590</color>
+    <color name="colorWarn">#F0883E</color>
+
+    <!-- Divider -->
+    <color name="divider">#21262D</color>
+
+    <!-- System -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
